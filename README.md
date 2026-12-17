@@ -1,4 +1,4 @@
-## Yenny Porras
+## Yenny Paola Porras
 
 **De la primera idea al producto.** Desarrolladora full stack con base en diseño multimedia: entiendo el problema, diseño la experiencia, la desarrollo y la mantengo en producción. Me estoy especializando en IA aplicada.
 
